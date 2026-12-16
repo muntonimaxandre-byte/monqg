@@ -1,0 +1,3 @@
+# Copie ce fichier en ".dev.vars" pour tester en local (il est ignoré par git)
+APP_USER=ton_identifiant
+PASSWORD_HASH=colle_ici_le_hash_genere_par_npm_run_set-password
